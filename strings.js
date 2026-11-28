@@ -15,3 +15,7 @@ console.log(`${day}.${month}.${year}`)
 const c = "Node.js разработчик"
 console.log(c.startsWith("Node"))
 console.log(c.endsWith("разработчик"))
+
+const num = 42
+const num1 = ('00000000' + num).slice(-8)
+console.log(num1)
